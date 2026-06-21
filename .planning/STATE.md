@@ -1,9 +1,9 @@
 # Project State
 
 ## Current Position
-- **Current Phase**: Phase 0: Specification & Initialization
-- **Active Task**: Setting up GSD planning directory and workspace base configurations.
-- **Current Focus**: Launching Phase 1 (Core Infrastructure, SQLite Schema, and Auth Backend).
+- **Current Phase**: Phase 1: Setup, Core Infrastructure & Authentication Backend
+- **Active Task**: Executing task list for Phase 1.
+- **Current Focus**: Setting up workspace root, Node.js environment, and Prisma database initialization (Tasks T01-T03).
 
 ## Requirements Status
 - **F01 (Patron Registration)**: 🔴 Not Started
@@ -30,3 +30,6 @@
 - **Environment**: Containerized workflow with Docker and Docker Compose.
 - **Theme**: Sleek Minimalist design featuring light/dark style and soft shadows.
 - **Messaging**: Integrated real SMTP email notification capability (using Nodemailer).
+- **ORM Choice**: Using Prisma ORM to manage database migrations and queries in SQLite.
+- **Auth Token Strategy**: Employing standard Bearer Token (Authorization Headers) for API client JWT delivery.
+- **Seed Configuration**: Seeding a default librarian account `librarian@library.com` with password `Librarian123!`.
