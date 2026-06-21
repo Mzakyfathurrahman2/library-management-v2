@@ -1,9 +1,9 @@
 # Project State
 
 ## Current Position
-- **Current Phase**: Phase 1: Setup, Core Infrastructure & Authentication Backend
-- **Active Task**: Phase 1 completed successfully! Ready to transition to Phase 2.
-- **Current Focus**: Transitioning to Phase 2 (Catalog, Borrow/Return Backend, and Real Email Service).
+- **Current Phase**: Phase 2: Catalog, Borrow/Return Backend, and Real Email Service
+- **Active Task**: Executing task list for Phase 2.
+- **Current Focus**: Updating database seeds and implementing catalog CRUD APIs (Tasks T01-T02).
 
 ## Requirements Status
 - **F01 (Patron Registration)**: 🟢 Completed
@@ -34,3 +34,6 @@
 - **Auth Token Strategy**: Employing standard Bearer Token (Authorization Headers) for API client JWT delivery.
 - **Seed Configuration**: Seeding a default librarian account `librarian@library.com` with password `Librarian123!`.
 - **Database Persistence**: Persistent Docker volume maps `/app/database` containing the SQLite DB file.
+- **Local Mail Testing**: maildev service added to local Docker setup to inspect SMTP outputs.
+- **Duplicate Prevention**: Student double checkout requests blocked for active PENDING/BORROWED states.
+- **Alert Execution**: Automated daily overdue scanner via node-cron, supplemented by a Librarian-only manual endpoint.
