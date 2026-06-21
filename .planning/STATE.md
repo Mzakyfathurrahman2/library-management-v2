@@ -6,21 +6,21 @@
 - **Current Focus**: Launching Phase 1 (Core Infrastructure, SQLite Schema, and Auth Backend).
 
 ## Requirements Status
-- **REQ-AUTH-01**: 🔴 Not Started
-- **REQ-AUTH-02**: 🔴 Not Started
-- **REQ-AUTH-03**: 🔴 Not Started
-- **REQ-CAT-01**: 🔴 Not Started
-- **REQ-CAT-02**: 🔴 Not Started
-- **REQ-BORROW-01**: 🔴 Not Started
-- **REQ-BORROW-02**: 🔴 Not Started
-- **REQ-BORROW-03**: 🔴 Not Started
-- **REQ-NOTIF-01**: 🔴 Not Started
-- **REQ-NOTIF-02**: 🔴 Not Started
-- **REQ-DASH-01**: 🔴 Not Started
-- **REQ-DASH-02**: 🔴 Not Started
-- **REQ-SYS-01**: 🔴 Not Started
-- **REQ-SYS-02**: 🔴 Not Started
-- **REQ-SYS-03**: 🔴 Not Started
+- **F01 (Patron Registration)**: 🔴 Not Started
+- **F02 (User Login)**: 🔴 Not Started
+- **F03 (Role-Based Access Control)**: 🔴 Not Started
+- **F04 (Catalog Management - Librarian)**: 🔴 Not Started
+- **F05 (Search & Filter - All)**: 🔴 Not Started
+- **F06 (Borrow Request - Student)**: 🔴 Not Started
+- **F07 (Request Approval - Librarian)**: 🔴 Not Started
+- **F08 (Book Return - Librarian)**: 🔴 Not Started
+- **F09 (Real Email Notification System)**: 🔴 Not Started
+- **F10 (Overdue Email Alerts)**: 🔴 Not Started
+- **F11 (Librarian Analytics)**: 🔴 Not Started
+- **F12 (Visual Statistics)**: 🔴 Not Started
+- **F13 (Database Schema)**: 🔴 Not Started
+- **F14 (Docker Support)**: 🔴 Not Started
+- **F15 (Sleek Minimalist UI)**: 🔴 Not Started
 
 ## Active Blockers
 - None
@@ -29,3 +29,4 @@
 - **Architecture**: Separated Frontend (React Vite + TypeScript) and Backend (Node + Express + TypeScript) with a SQLite database.
 - **Environment**: Containerized workflow with Docker and Docker Compose.
 - **Theme**: Sleek Minimalist design featuring light/dark style and soft shadows.
+- **Messaging**: Integrated real SMTP email notification capability (using Nodemailer).
