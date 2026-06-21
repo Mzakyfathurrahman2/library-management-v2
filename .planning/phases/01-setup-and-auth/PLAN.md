@@ -38,7 +38,7 @@ This plan details the tasks required to set up the workspace, configure Prisma O
   - `POST /api/auth/register` creates a student user with hashed password and role defaulting to `student`.
   - `POST /api/auth/login` checks credentials and returns a valid JWT Bearer token on success.
   - Endpoint responses return correct status codes (`200`/`201` for success, `400`/`401` for failures).
-* **Status**: 🔴 Pending
+* **Status**: 🟢 Completed
 
 ### T05: Auth & Role-Based Access Control Middlewares
 * **Description**: Build JWT verification middleware and role enforcement middleware to secure endpoints based on user roles (`student` vs `librarian`).
@@ -48,7 +48,7 @@ This plan details the tasks required to set up the workspace, configure Prisma O
   - `requireRole(role)` middleware permits or blocks requests.
   - Unauthorized requests return `401 Unauthorized` or `403 Forbidden` status codes.
   - `GET /api/auth/me` retrieves details of the currently logged-in user to verify the token context.
-* **Status**: 🔴 Pending
+* **Status**: 🟢 Completed
 
 ### T06: Docker Configuration for Services
 * **Description**: Write `Dockerfile` configurations for the backend API and frontend React placeholder, and orchestrate them using `docker-compose.yml` with SQLite persistence.

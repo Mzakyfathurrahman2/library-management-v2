@@ -1,6 +1,7 @@
 import express, { Request, Response } from 'express';
 import cors from 'cors';
 import dotenv from 'dotenv';
+import authRoutes from './routes/authRoutes.js';
 
 // Load environment variables
 dotenv.config();
@@ -17,6 +18,9 @@ app.use(cors({
 
 // Parse JSON bodies
 app.use(express.json());
+
+// Routes
+app.use('/api/auth', authRoutes);
 
 // Base health check route
 app.get('/', (req: Request, res: Response) => {
