@@ -56,7 +56,7 @@ This plan details the tasks required to set up the workspace, configure Prisma O
 * **Acceptance Criteria**:
   - `backend/Dockerfile` defines a multi-stage production container build.
   - Root `docker-compose.yml` coordinates the `backend` running on port `5000` and maps a persistent volume for the database file (`sqlite-data`).
-* **Status**: 🔴 Pending
+* **Status**: 🟢 Completed
 
 ### T07: Automated Integration Tests for Auth & API
 * **Description**: Implement a test suite or verification script to test the APIs for user registration, user login, token-based requests, and RBAC security rules.
