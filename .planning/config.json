@@ -1,0 +1,11 @@
+{
+  "projectName": "library-management-v2",
+  "version": "2.0.0",
+  "currentPhase": 0,
+  "techStack": {
+    "frontend": "React (TypeScript, Vite)",
+    "backend": "Node.js (Express, TypeScript)",
+    "database": "SQLite",
+    "containerization": "Docker"
+  }
+}
