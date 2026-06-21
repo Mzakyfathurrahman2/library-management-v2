@@ -19,7 +19,7 @@ This plan details the tasks required to set up the workspace, configure Prisma O
   - `backend/package.json` initialized.
   - `backend/tsconfig.json` configured for compilation.
   - Running boilerplate server at `backend/src/index.ts`.
-* **Status**: 🔴 Pending
+* **Status**: 🟢 Completed
 
 ### T03: Prisma ORM Integration, SQLite Schema & Seeding
 * **Description**: Set up Prisma ORM, define the initial `User` schema (along with definitions for `Book`, `BorrowRequest`, and `OverdueAlert`), configure migrations, and write a database seeding script to insert the default librarian user.
