@@ -29,7 +29,7 @@ This plan details the tasks required to set up the workspace, configure Prisma O
   - Migrations initialized and database tables created.
   - Database seed script populated with one default librarian account (`librarian@library.com` / `Librarian123!`).
   - Running `npx prisma db seed` successfully populates the librarian user.
-* **Status**: 🔴 Pending
+* **Status**: 🟢 Completed
 
 ### T04: User Authentication Controller (F01, F02)
 * **Description**: Create helper utilities for password hashing (`bcryptjs`) and JWT creation, and implement registration/login route controllers.

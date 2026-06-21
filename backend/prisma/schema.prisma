@@ -1,0 +1,53 @@
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model User {
+  id           String          @id @default(uuid())
+  name         String
+  email        String          @unique
+  passwordHash String
+  role         String          // "student" | "librarian"
+  createdAt    DateTime        @default(now())
+  updatedAt    DateTime        @updatedAt
+  requests     BorrowRequest[]
+}
+
+model Book {
+  id                String          @id @default(uuid())
+  title             String
+  author            String
+  category          String
+  isbn              String          @unique
+  description       String?
+  totalQuantity     Int
+  availableQuantity Int
+  requests          BorrowRequest[]
+}
+
+model BorrowRequest {
+  id           String         @id @default(uuid())
+  userId       String
+  bookId       String
+  status       String         // "PENDING" | "APPROVED" | "REJECTED" | "RETURNED"
+  requestDate  DateTime       @default(now())
+  borrowDate   DateTime?
+  dueDate      DateTime?
+  returnDate   DateTime?
+  user         User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  book         Book           @relation(fields: [bookId], references: [id], onDelete: Cascade)
+  overdueAlert OverdueAlert?
+}
+
+model OverdueAlert {
+  id              String        @id @default(uuid())
+  borrowRequestId String        @unique
+  sentAt          DateTime      @default(now())
+  status          String        // "SENT" | "FAILED"
+  borrowRequest   BorrowRequest @relation(fields: [borrowRequestId], references: [id], onDelete: Cascade)
+}
