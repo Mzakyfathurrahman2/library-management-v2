@@ -10,7 +10,7 @@ This plan details the tasks required to set up the workspace, configure Prisma O
 * **Acceptance Criteria**:
   - `backend/` and `frontend/` directories created.
   - `.gitignore` configured to ignore `node_modules`, `.env`, and SQLite databases (`*.db`, `*.db-journal`).
-* **Status**: 🔴 Pending
+* **Status**: 🟢 Completed
 
 ### T02: Backend Project Setup & TypeScript Configuration
 * **Description**: Initialize the Express API service in TypeScript with essential dependencies (`express`, `cors`, `dotenv`, `jsonwebtoken`, `bcryptjs`, and dev typings).
